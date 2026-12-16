@@ -54,7 +54,7 @@ a { color: inherit; }
 
 .brand {
   display: inline-flex;
-  width: min(100%, 292px);
+  width: min(100%, 340px);
   justify-content: center;
   border-radius: 12px;
   outline-offset: 5px;
@@ -96,10 +96,10 @@ h1, h2, .section-kicker {
 h1 {
   max-width: 570px;
   margin: 0 auto;
-  font-size: clamp(1.72rem, 8vw, 2.45rem);
+  font-size: clamp(1.08rem, 4.2vw, 1.38rem);
   font-weight: 600;
-  letter-spacing: -.055em;
-  line-height: 1.12;
+  letter-spacing: -.025em;
+  line-height: 1.3;
   text-wrap: balance;
 }
 
@@ -382,7 +382,7 @@ h2 {
 
 @media (min-width: 600px) {
   .page-shell { padding-top: 54px; }
-  .brand { width: 320px; }
+  .brand { width: 360px; }
   .link-list { gap: 11px; margin-top: 32px; }
   .link-card { min-height: 74px; padding: 12px 17px; }
   .service-list { grid-template-columns: 1fr 1fr; column-gap: 16px; }
