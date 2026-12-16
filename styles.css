@@ -54,17 +54,25 @@ a { color: inherit; }
 
 .brand {
   display: inline-flex;
-  width: min(100%, 340px);
+  width: min(100%, 220px);
+  aspect-ratio: 1;
+  align-items: center;
   justify-content: center;
-  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 50%;
   outline-offset: 5px;
+  background: #000;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .28), 0 0 26px rgba(20, 124, 255, .12);
 }
 
 .brand img {
   display: block;
   width: 100%;
-  height: auto;
-  filter: drop-shadow(0 12px 28px rgba(0, 91, 210, .15));
+  height: 100%;
+  padding: 13px;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 12px rgba(0, 91, 210, .18));
 }
 
 .eyebrow {
@@ -361,12 +369,15 @@ h2 {
 
 .site-footer {
   display: grid;
+  width: 100vw;
   justify-items: center;
   gap: 6px;
   margin-top: 42px;
-  padding: 20px 0 0;
-  border-top: 1px solid rgba(255, 255, 255, .08);
-  color: #7f8b9a;
+  margin-left: calc(50% - 50vw);
+  padding: 24px 18px 22px;
+  border-top: 1px solid rgba(255, 255, 255, .1);
+  color: #8d98a7;
+  background: #000;
   font-size: .74rem;
   text-align: center;
 }
@@ -382,7 +393,7 @@ h2 {
 
 @media (min-width: 600px) {
   .page-shell { padding-top: 54px; }
-  .brand { width: 360px; }
+  .brand { width: 240px; }
   .link-list { gap: 11px; margin-top: 32px; }
   .link-card { min-height: 74px; padding: 12px 17px; }
   .service-list { grid-template-columns: 1fr 1fr; column-gap: 16px; }
